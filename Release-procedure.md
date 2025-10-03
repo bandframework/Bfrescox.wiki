@@ -6,3 +6,5 @@ This is a scratchpad for the moment
   * check for any removed or additional features
 * Confirm that all actions are working with new version and review build logs carefully
 * Determine how to update the `bfrescox` and `bfrescoxpro` versions based on what has changed.
+* Since we are using `setuptools-scm` to manage the package version, we have the possibility of including more files than intended in distributions.  Therefore, check contents of package and update `MANIFEST.in` to achieve minimal distributions.
+* Ensure that LICENSE file is included in distributions
