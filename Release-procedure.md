@@ -1,6 +1,6 @@
 This is a scratchpad for the moment
 
-* Determine which commit in Frescox GitHub repository should be used and update `frescox.wrap`
+* Determine which commit in Frescox GitHub repository should be used and update `frescox.wrap`.  Ensure that Frescox commit used is documented in the official release information so that users can find it without digging through files.
 * Review all Frescox changes since last official Frescox version used by Bfrescox and
   * check for any possible updates to build system that might be needed
   * check for any removed or additional features
